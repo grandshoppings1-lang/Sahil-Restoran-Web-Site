@@ -1,0 +1,320 @@
+<!-- xezer-sahili-restorani/index.html -->
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Xəzər Sahili Restoranı · Sahil Restoranı Corat, Sumqayıt</title>
+  <meta name="description" content="Sumqayıt, Corat sahilində Xəzər dənizinin kənarında Xəzər Sahili Restoranı — Corat qutabı, təzə Xəzər balıqları, manqal və samovar çayı." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Xəzər Sahili Restoranı">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M2 16c2.5-2 5-2 7.5 0s5 2 7.5 0 5-2 7 0" />
+            <path d="M2 20c2.5-2 5-2 7.5 0s5 2 7.5 0 5-2 7 0" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Xəzər Sahili</span>
+          <span class="brand-sub">Sahil Restoranı · Corat</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Əsas naviqasiya">
+        <a href="#story" data-i18n="navStory">Haqqımızda</a>
+        <a href="#menu" data-i18n="navMenu">Menyu</a>
+        <a href="#spaces" data-i18n="navSpaces">Məkanlar</a>
+        <a href="#location" data-i18n="navLocation">Ünvan</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="az">AZ</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="ru">RU</button>
+        </div>
+
+        <a href="#reserve" class="btn btn-whatsapp btn-sm header-reserve-cta" data-i18n="navReserve">WhatsApp Rezerv</a>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menyu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav-panel" id="mobileNavPanel">
+    <a href="#story" data-i18n="navStory">Haqqımızda</a>
+    <a href="#menu" data-i18n="navMenu">Menyu</a>
+    <a href="#spaces" data-i18n="navSpaces">Məkanlar</a>
+    <a href="#location" data-i18n="navLocation">Ünvan</a>
+    <a href="#reserve" class="btn btn-whatsapp btn-sm" data-i18n="navReserve">WhatsApp Rezerv</a>
+  </div>
+
+  <main id="top">
+    <!-- Calm Hero Card -->
+    <div class="container hero-wrap">
+      <section class="hero">
+        <div class="hero-bg">
+          <img src="assets/hero-terrace.jpg" alt="Xəzər Sahili Restoranı Corat dənizkənarı terrası" />
+          <div class="hero-scrim"></div>
+        </div>
+
+        <div class="hero-content">
+          <div class="hero-meta-line">
+            <span data-i18n="heroEyebrow">Sumqayıt, Corat sahili</span>
+            <span>·</span>
+            <span><span class="status-dot" id="statusDot"></span><span id="statusText">İndi açıqdır</span></span>
+          </div>
+
+          <h1 class="hero-title" data-i18n="heroTitle">Xəzər sahilində sakit və dadlı süfrələr</h1>
+          <p class="hero-desc" data-i18n="heroDesc">
+            Təzə Xəzər balıqları, sac üstündə isti Corat qutabı, kömürdə manqal və dəniz kənarında samovar çayı.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#reserve" class="btn btn-whatsapp" data-i18n="ctaReserve">WhatsApp ilə Rezerv Et</a>
+            <a href="#menu" class="btn btn-outline-light" data-i18n="ctaMenu">Menyuya Bax</a>
+            <a
+              href="https://www.google.com/maps/place/Sahil+Restorani+Corat/@40.5742679,49.7223293,17z/data=!4m6!3m5!1s0x403091413c6c5857:0x32c4abb30f248ef0!8m2!3d40.5742497!4d49.7224725!16s%2Fg%2F11h3fqf8g7?entry=ttu"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline-light"
+              data-config-href="googleMapsUrl"
+              data-i18n="ctaDirections"
+            >
+              Yol Göstər
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Story Section -->
+    <section class="section" id="story">
+      <div class="container story-grid">
+        <div class="story-copy">
+          <span class="section-eyebrow" data-i18n="storyEyebrow">Haqqımızda</span>
+          <h2 class="section-title" data-i18n="storyTitle">Corat sahilində ailəvi istirahət və milli mətbəx</h2>
+          <p data-i18n="storyText1">
+            Xəzər dənizinə sıfır məsafədə yerləşən məkanımızda həm sakit ailəvi şam yeməkləri, həm də qonaqlıqlar üçün rahat şərait yaradılıb.
+          </p>
+          <p data-i18n="storyText2">
+            Sifariş anında hazırlanan Corat qutabı, təzə Xəzər balıqları, odun közündə kabablar və kömür samovarı ilə qulluğunuzdayıq.
+          </p>
+
+          <div class="story-tags">
+            <span class="story-tag" data-i18n="pillar1Title">Təzə Xəzər Balığı</span>
+            <span class="story-tag" data-i18n="pillar2Title">Orijinal Corat Qutabı</span>
+            <span class="story-tag" data-i18n="pillar3Title">Samovar Çayı</span>
+          </div>
+        </div>
+
+        <div class="story-photo">
+          <img src="assets/dish-qutab.jpg" alt="Orijinal Corat qutabı süfrəsi" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="section section-soft" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="menuEyebrow">Mətbəximiz</span>
+          <h2 class="section-title" data-i18n="menuTitle">Seçilmiş Menyu</h2>
+          <p class="section-subtitle" data-i18n="menuSubtitle">Ən çox sifariş edilən Corat təamları və dəniz məhsulları.</p>
+        </div>
+
+        <div class="category-tabs" id="categoryTabs" role="tablist"></div>
+        <div class="menu-grid" id="menuGrid"></div>
+      </div>
+    </section>
+
+    <!-- Spaces Section -->
+    <section class="section" id="spaces">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="spacesEyebrow">Məkanlar</span>
+          <h2 class="section-title" data-i18n="spacesTitle">Oturma Zonaları</h2>
+          <p class="section-subtitle" data-i18n="spacesSubtitle">İstədiyiniz zonanı seçib birbaşa WhatsApp-da yazın.</p>
+        </div>
+
+        <div class="spaces-grid" id="spacesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section class="section section-soft" id="reserve">
+      <div class="container reserve-wrap">
+        <div class="reserve-aside">
+          <span class="section-eyebrow" data-i18n="reserveEyebrow">Masa Rezervasiyası</span>
+          <h2 class="section-title" data-i18n="reserveTitle">WhatsApp ilə sürətli rezerv</h2>
+          <p data-i18n="reserveSubtitle">
+            Qısa məlumatları doldurun — hazır mesaj birbaşa WhatsApp-da açılacaq.
+          </p>
+
+          <div class="reserve-meta">
+            <div class="reserve-meta-row">
+              <strong id="hoursText">Hər gün: 10:00 – 00:00</strong>
+            </div>
+            <div class="reserve-meta-row">
+              <span>Sumqayıt, Corat sahili</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="reserve-form-card">
+          <form id="reserveForm">
+            <div class="form-grid">
+              <div class="form-field full">
+                <label for="resName" data-i18n="labelName">Adınız</label>
+                <input id="resName" type="text" required data-i18n-placeholder="placeholderName" placeholder="Məs: Ramil Əliyev" />
+              </div>
+
+              <div class="form-field">
+                <label for="resDate" data-i18n="labelDate">Tarix</label>
+                <input id="resDate" type="date" required />
+              </div>
+
+              <div class="form-field">
+                <label for="resTime" data-i18n="labelTime">Saat</label>
+                <input id="resTime" type="time" value="19:00" required />
+              </div>
+
+              <div class="form-field">
+                <label for="resGuests" data-i18n="labelGuests">Qonaq Sayı</label>
+                <input id="resGuests" type="number" min="1" max="80" value="4" required />
+              </div>
+
+              <div class="form-field">
+                <label for="resZone" data-i18n="labelZone">Oturma Zonası</label>
+                <select id="resZone"></select>
+              </div>
+
+              <div class="form-field full">
+                <label for="resNotes" data-i18n="labelNotes">Qeyd (istəyə bağlı)</label>
+                <textarea id="resNotes" rows="2" data-i18n-placeholder="placeholderNotes" placeholder="Məs: Dənizə yaxın masa, ad günü..."></textarea>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-whatsapp" data-i18n="submitReserve">WhatsApp-a Yaz & Rezerv Et</button>
+              <a href="#" data-wa-direct target="_blank" rel="noopener noreferrer" class="btn btn-outline" data-i18n="waDirectBtn">
+                Sadəcə WhatsApp-a Yaz
+              </a>
+            </div>
+          </form>
+
+          <div class="reserve-confirmation" id="reserveConfirmation" hidden>
+            <h4 data-i18n="reserveReadyTitle">Mesaj hazırdır!</h4>
+            <p data-i18n="reserveReadyDesc">WhatsApp açılmadısa, aşağıdakı düyməyə toxunun:</p>
+            <div class="reserve-summary-box" id="reserveSummaryBox"></div>
+            <a id="confirmWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm" data-i18n="confirmWaBtn">
+              WhatsApp-da Aç
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location -->
+    <section class="section" id="location">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="locationEyebrow">Ünvan & Xəritə</span>
+          <h2 class="section-title" data-i18n="locationTitle">Corat Sahilindəki Ünvanımız</h2>
+        </div>
+
+        <div class="location-grid">
+          <div class="location-card">
+            <div class="info-list">
+              <div class="info-item">
+                <strong data-i18n="locLabelAddress">Ünvan</strong>
+                <span data-i18n="locValAddress">Sahil Restoranı Corat — Sumqayıt, Corat sahili</span>
+              </div>
+
+              <div class="info-item">
+                <strong data-i18n="locLabelHours">İş Saatları</strong>
+                <span id="locationHoursText">Hər gün: 10:00 – 00:00</span>
+              </div>
+
+              <div class="info-item">
+                <strong data-i18n="locLabelPhone">Telefon / WhatsApp</strong>
+                <a href="tel:+994500000000" data-config-href="phoneHref" data-config-text="phoneDisplay">+994 (50) 000 00 00</a>
+              </div>
+            </div>
+
+            <div class="location-buttons">
+              <a href="#" data-wa-direct target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm" data-i18n="waDirectBtn">
+                Sadəcə WhatsApp-a Yaz
+              </a>
+              <a
+                href="https://www.google.com/maps/place/Sahil+Restorani+Corat/@40.5742679,49.7223293,17z/data=!4m6!3m5!1s0x403091413c6c5857:0x32c4abb30f248ef0!8m2!3d40.5742497!4d49.7224725!16s%2Fg%2F11h3fqf8g7?entry=ttu"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-sm"
+                data-config-href="googleMapsUrl"
+                data-i18n="btnGoogleMaps"
+              >
+                Google Maps-də Aç
+              </a>
+              <a
+                href="https://waze.com/ul?ll=40.5742497,49.7224725&navigate=yes"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline btn-sm"
+                data-config-href="wazeUrl"
+                data-i18n="btnWaze"
+              >
+                Waze ilə Gəl
+              </a>
+            </div>
+          </div>
+
+          <div class="map-frame-wrap">
+            <iframe
+              title="Sahil Restoranı Corat Google Maps"
+              src="https://maps.google.com/maps?q=40.5742497,49.7224725&z=17&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footerRights">Xəzər Sahili Restoranı (Sahil Restoranı Corat). Bütün hüquqlar qorunur.</span>
+      <span data-i18n="footerPitchNote">Demo versiya · Məlumatları js/data.js faylından yeniləmək mümkündür.</span>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Bar -->
+  <div class="mobile-dock" aria-label="Sürətli əlaqə">
+    <a href="tel:+994500000000" data-config-href="phoneHref" data-i18n="btnCallNow">Zəng Et</a>
+    <a
+      href="https://www.google.com/maps/place/Sahil+Restorani+Corat/@40.5742679,49.7223293,17z/data=!4m6!3m5!1s0x403091413c6c5857:0x32c4abb30f248ef0!8m2!3d40.5742497!4d49.7224725!16s%2Fg%2F11h3fqf8g7?entry=ttu"
+      target="_blank"
+      rel="noopener noreferrer"
+      data-config-href="googleMapsUrl"
+      data-i18n="ctaDirections"
+    >
+      Yol Göstər
+    </a>
+    <a href="#" data-wa-direct target="_blank" rel="noopener noreferrer" class="dock-wa" data-i18n="dockWa">WhatsApp</a>
+  </div>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
